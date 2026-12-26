@@ -7,6 +7,10 @@ the action if you want a last warning.
 ![Platform](https://img.shields.io/badge/platform-Windows-10%2F11-0078D4)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshot
+
+![ADIOS](screenshot.png)
+
 ## Features
 
 - **Shut down, restart or sleep** after a delay you choose (minutes + seconds).
