@@ -1,5 +1,7 @@
 # ADIOS
 
+![Screenshot](screenshot.png)
+
 ADIOS is a tiny, lightweight Windows utility designed to schedule automated system shutdown, restart, or sleep tasks.
 
 ## What It Is Used For
