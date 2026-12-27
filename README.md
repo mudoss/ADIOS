@@ -1,6 +1,6 @@
 # ADIOS
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 ADIOS is a tiny, lightweight Windows utility designed to schedule automated system shutdown, restart, or sleep tasks.
 
@@ -15,6 +15,12 @@ ADIOS allows users to set a precise timer (hours, minutes, seconds) to automatic
 - **⚡ Multiple Power Modes**: Choose between Shutdown, Restart, and Sleep.
 - **🖥️ Minimalist UI**: Clean, dark-themed, lightweight desktop interface.
 - **🔔 System Tray Support**: Runs quietly in the background until the timer triggers.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
